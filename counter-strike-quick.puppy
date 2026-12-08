@@ -1,0 +1,6 @@
+[ENTRY]
+CATEGORY=Ports
+NAME=CS 1.6 Quick Play
+DESCRIPTION=dust_2 Deathmatch Quick play
+ICON=/home/player/.local/share/icons/counterstrike.jpg
+COMMAND=sh /home/player/ports/cstrike/run.sh gles1 de_dust2

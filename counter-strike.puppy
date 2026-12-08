@@ -1,0 +1,6 @@
+[ENTRY]
+CATEGORY=Ports
+NAME=Counter-Strike 1.6
+DESCRIPTION=Counter-Strike 1.6 Full game (Xash3D FWGS)
+ICON=/home/player/.local/share/icons/counterstrike.jpg
+COMMAND=sh /home/player/ports/cstrike/run.sh gles1
