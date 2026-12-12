@@ -4,7 +4,7 @@ if len(sys.argv) < 3:
     sys.exit("usage: make-release.py SD_HOME_PATH STEAM_HALFLIFE_PATH [OUT.zip]")
 HOME = sys.argv[1]
 STEAM = sys.argv[2]
-OUT = sys.argv[3] if len(sys.argv) > 3 else os.path.expanduser("~/Desktop/cstrike-port-temiz.zip")
+OUT = sys.argv[3] if len(sys.argv) > 3 else os.path.expanduser("~/Desktop/Counter-Strike 1.6 port.zip")
 
 PORT = os.path.join(HOME, "ports", "cstrike")
 if not os.path.isdir(PORT):

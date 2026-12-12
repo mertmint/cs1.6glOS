@@ -8,7 +8,7 @@
 
 ## Steps
 
-1. **Download** the zip from the [Releases](../../../releases) page.
+1. **Download** `Counter-Strike.1.6.port.zip` from the [Releases](../../../releases) page.
 2. **Unzip with 7-Zip** into the root of the SD card HOME partition. The archive is packed so that `ports/` and the launcher entries land in the right places. Other tools may break the folder structure.
 3. **Add your game files.** In your Steam folder, open `Half-Life`. Copy the `valve` and `cstrike` folders into `ports/cstrike` on the card. Do not copy the _hd folders.
 4. **Skip the port's own files.** If your file manager asks about replacing `client.so`, `cs.so` or the menu files, choose Skip. Those are the ARM versions made for this port.

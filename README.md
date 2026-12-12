@@ -19,7 +19,7 @@ A Counter-Strike 1.6 port for [goodluckOS](https://github.com/CodeZombie/goodluc
 
 ## Quick start
 
-1. Download the zip from [Releases](../../releases) and unzip it with [7-Zip](https://www.7-zip.org/) into the root of the SD card HOME partition.
+1. Download `Counter-Strike.1.6.port.zip` from [Releases](../../releases) and unzip it with [7-Zip](https://www.7-zip.org/) into the root of the SD card HOME partition.
 2. Copy the valve and cstrike folders from your own Steam copy into `ports/cstrike`, see [Game files](#game-files-where-to-get-them-and-where-to-put-them) below.
 3. Start one of the two new entries in the Ports menu.
 
