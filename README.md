@@ -7,13 +7,12 @@
   <img alt="game files" src="https://img.shields.io/badge/game%20files-not%20included-lightgrey">
 </p>
 
-A Counter-Strike 1.6 port for [goodluckOS](https://github.com/CodeZombie/goodluckOS), the firmware for Allwinner A23/A33 handhelds. Tested on a GA36-MB. **No game data is included.** You bring your own copy.
+A Counter-Strike 1.6 port for [goodluckOS](https://github.com/CodeZombie/goodluckOS), the firmware for Allwinner A23/A33 handhelds. **No game data is included.** You bring your own copy.
 
 **[Download](../../releases)** · [Install guide](docs/INSTALL.md) · [Controls](#controls-please-read-before-playing) · [Troubleshooting](docs/TROUBLESHOOTING.md) · [Build from source](docs/BUILD.md)
 
 ## Highlights
 
-- Two launchers in the Ports menu: the full game, and a one-button Quick Play.
 - Gamepad layout designed for a handheld, with layers for team selection, buying and bots.
 - Bots included. dust_2 is ready, other maps are learned on first load.
 - Everything unpacks into the right folders with a single 7-Zip extract.
@@ -27,6 +26,8 @@ A Counter-Strike 1.6 port for [goodluckOS](https://github.com/CodeZombie/goodluc
 More detail, with screenshots of the folder layout in text form, is in the [install guide](docs/INSTALL.md).
 
 ## Game modes
+
+After installing, two launchers appear in the Ports menu:
 
 | Launcher | What it does |
 |---|---|

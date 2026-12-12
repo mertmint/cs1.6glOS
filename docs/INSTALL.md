@@ -2,7 +2,7 @@
 
 ## What you need
 
-- A handheld running goodluckOS (Allwinner A23/A33, tested on a GA36-MB).
+- A handheld running goodluckOS (Allwinner A23/A33).
 - A computer with [7-Zip](https://www.7-zip.org/) and a card reader.
 - Your own copy of Counter-Strike, for example the Steam version.
 
