@@ -9,7 +9,7 @@
 
 A Counter-Strike 1.6 port for [goodluckOS](https://github.com/CodeZombie/goodluckOS), the firmware for Allwinner A23/A33 handhelds. **No game data is included.** You bring your own copy.
 
-**[Download](../../releases)** · [Install guide](docs/INSTALL.md) · [Controls](#controls-please-read-before-playing) · [Troubleshooting](docs/TROUBLESHOOTING.md) · [Build from source](docs/BUILD.md)
+**[Download](../../releases)** · [Install guide](docs/INSTALL.md) · [Controls](#controls-please-read-before-playing) · [Troubleshooting](docs/TROUBLESHOOTING.md)
 
 ## Highlights
 
