@@ -16,7 +16,7 @@ If the sky is black, convert the 32-bit .tga files in cstrike/gfx/env to 24-bit 
 
 ## Controls (please read before playing)
 
-**The button layout is different from a normal game, and you need it to pick a team, buy weapons and add bots.**
+**You need this layout to pick a team, buy weapons and add bots.**
 
 Hold B for the team and bot layer, hold R2 for the buy layer.
 
