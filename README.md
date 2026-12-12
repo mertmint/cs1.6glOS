@@ -76,20 +76,6 @@ Bot and server settings for Quick Play live in `ports/cstrike/cstrike/listenserv
 
 More in [Troubleshooting](docs/TROUBLESHOOTING.md). Found something new? [Open an issue](../../issues/new/choose).
 
-## Repository layout
-
-| Path | Purpose |
-|---|---|
-| `run.sh`, `*.puppy` | Launcher script and Ports menu entries |
-| `data/` | Controls and server settings |
-| `Dockerfile`, `toolchain-armhf.cmake`, `build.sh` | Cross-compile the armhf libraries |
-| `tools/make-release.py` | Builds a clean release zip from a working SD card |
-| `docs/` | Install, troubleshooting and build guides |
-
-## Contributing
-
-Bug reports and pull requests are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md).
-
 ## Credits and licenses
 
 Built on [Xash3D FWGS](https://github.com/FWGS/xash3d-fwgs), [cs16-client](https://github.com/Velaron/cs16-client) and ReGameDLL. These projects have their own licenses, see their repositories for the source code. The launcher scripts and configs in this repository are under the [MIT license](LICENSE).
