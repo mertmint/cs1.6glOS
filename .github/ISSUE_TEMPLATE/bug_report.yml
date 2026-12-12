@@ -1,0 +1,38 @@
+name: Bug report
+description: Something does not work
+labels: [bug]
+body:
+  - type: input
+    id: device
+    attributes:
+      label: Device
+      placeholder: GA36-MB, R36S clone ...
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: goodluckOS version
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Launcher
+      options:
+        - Counter-Strike 1.6 (full game)
+        - CS 1.6 Quick Play
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Paste the log from ports/cstrike if there is one.
