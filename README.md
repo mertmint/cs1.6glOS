@@ -14,9 +14,9 @@ A Counter-Strike 1.6 port for Allwinner A23/A33 handhelds (tested on a GA36-MB) 
 
 If the sky is black, convert the 32-bit .tga files in cstrike/gfx/env to 24-bit RGB.
 
-## CONTROLS: PLEASE READ BEFORE PLAYING
+## Controls (please read before playing)
 
-**THE BUTTON LAYOUT IS DIFFERENT FROM A NORMAL GAME. YOU NEED IT TO PICK A TEAM, BUY WEAPONS AND ADD BOTS.**
+**The button layout is different from a normal game, and you need it to pick a team, buy weapons and add bots.**
 
 Hold B for the team and bot layer, hold R2 for the buy layer.
 
