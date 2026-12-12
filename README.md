@@ -76,22 +76,6 @@ Bot and server settings for Quick Play live in `ports/cstrike/cstrike/listenserv
 
 More in [Troubleshooting](docs/TROUBLESHOOTING.md). Found something new? [Open an issue](../../issues/new/choose).
 
-## What is in the release
-
-```
-ports/cstrike/
-  xash3d, libxash.so, libref_*.so, libmenu.so ...   engine
-  run.sh                                            launcher script
-  cstrike/
-    cl_dlls/client.so   dlls/cs.so                  CS client and server libraries
-    userconfig.cfg      listenserver.cfg            controls and server settings
-    BotProfile.db       maps/de_dust2.nav           bot data
-.local/share/applications/                          the two Ports entries
-.local/share/icons/                                 launcher icon
-```
-
-The valve and cstrike game folders are yours to add. They are never part of this project.
-
 ## Repository layout
 
 | Path | Purpose |
