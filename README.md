@@ -107,6 +107,8 @@ More in [Troubleshooting](docs/TROUBLESHOOTING.md). Found something new? [Open a
 
 Built on [Xash3D FWGS](https://github.com/FWGS/xash3d-fwgs), [cs16-client](https://github.com/Velaron/cs16-client) and ReGameDLL. These projects have their own licenses, see their repositories for the source code. The launcher scripts and configs in this repository are under the [MIT license](LICENSE).
 
+Runs on [goodluckOS](https://github.com/CodeZombie/goodluckOS), the firmware by CodeZombie.
+
 Counter-Strike and Half-Life belong to Valve. This project is not affiliated with Valve.
 
 Made with the help of Claude.

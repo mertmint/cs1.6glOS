@@ -17,4 +17,4 @@ Use the button layers: hold B for teams and bots, hold R2 for buying. See [Contr
 
 ## Reporting a bug
 
-[Open an issue](../../../issues/new/choose) and include your device, goodluckOS version, what you did and what happened. If the game wrote a log file in `ports/cstrike`, attach it.
+[Open an issue](../../../issues/new/choose) and include your device, [goodluckOS](https://github.com/CodeZombie/goodluckOS) version, what you did and what happened. If the game wrote a log file in `ports/cstrike`, attach it.
