@@ -12,8 +12,6 @@ A Counter-Strike 1.6 port for Allwinner A23/A33 handhelds (tested on a GA36-MB) 
    - Counter-Strike 1.6 (full game)
    - CS 1.6 Quick Play (dust_2 deathmatch with bots)
 
-If the sky is black, convert the 32-bit .tga files in cstrike/gfx/env to 24-bit RGB.
-
 ## Controls (please read before playing)
 
 **You need this layout to pick a team, buy weapons and add bots.**
