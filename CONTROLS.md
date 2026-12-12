@@ -17,5 +17,3 @@ Hold B for the team and bot layer, hold R2 for the buy layer.
 | D-pad down | Weapon 3 (knife) | Weapon 5 (C4) | Smoke grenade |
 | D-pad left | Weapon 4 (grenade) | Auto-assign team | Defuse kit |
 | Back | Scoreboard | - | - |
-
-Some buy commands were written from memory and may not all work.

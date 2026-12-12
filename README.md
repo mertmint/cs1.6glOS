@@ -14,14 +14,30 @@ A Counter-Strike 1.6 port for Allwinner A23/A33 handhelds (tested on a GA36-MB) 
 
 If the sky is black, convert the 32-bit .tga files in cstrike/gfx/env to 24-bit RGB.
 
-Controls: see [CONTROLS.md](CONTROLS.md).
+## Controls
+
+Hold B for the team and bot layer, hold R2 for the buy layer.
+
+| Button | Normal | Hold B (team / bots) | Hold R2 (buy) |
+|---|---|---|---|
+| R1 | Fire | - | - |
+| L2 | Secondary fire | - | - |
+| L1 | Crouch | - | - |
+| A | Jump | Add bot | Primary weapon (AK47 / M4A1) |
+| X | Use | Drop weapon | Armor + helmet |
+| Y | Reload | Rebuy last purchase | Buy ammo |
+| Left stick click | Walk (silent) | Kick bots | Autobuy |
+| Right stick click | Last weapon | - | Pistol (Deagle) |
+| D-pad up | Weapon 1 | Join Terrorists | HE grenade |
+| D-pad right | Weapon 2 | Join Counter-Terrorists | Flashbang |
+| D-pad down | Weapon 3 (knife) | Weapon 5 (C4) | Smoke grenade |
+| D-pad left | Weapon 4 (grenade) | Auto-assign team | Defuse kit |
+| Back | Scoreboard | - | - |
 
 ## Known issues
 
-- Player and weapon models show without textures, the radar is a white square.
-- Only the GLES1 renderer works on this hardware.
+- Player and weapon models show without textures.
 - Bots are ready on dust_2 and learn other maps the first time you load them.
-- Some buy commands may not work.
 
 ## What is in here
 
