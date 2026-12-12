@@ -20,10 +20,37 @@ A Counter-Strike 1.6 port for [goodluckOS](https://github.com/CodeZombie/goodluc
 ## Quick start
 
 1. Download the zip from [Releases](../../releases) and unzip it with [7-Zip](https://www.7-zip.org/) into the root of the SD card HOME partition.
-2. Copy the valve and cstrike folders from your own Steam Half-Life folder into `ports/cstrike` (skip the _hd folders). If asked to replace client.so, cs.so or the menu files, choose Skip.
+2. Copy the valve and cstrike folders from your own Steam copy into `ports/cstrike`, see [Game files](#game-files-where-to-get-them-and-where-to-put-them) below.
 3. Start one of the two new entries in the Ports menu.
 
-More detail, with screenshots of the folder layout in text form, is in the [install guide](docs/INSTALL.md).
+More detail is in the [install guide](docs/INSTALL.md).
+
+## Game files: where to get them and where to put them
+
+The game files are not included. You need your own copy of Counter-Strike.
+
+**1. Get them.** Install Counter-Strike (it appears as "Counter-Strike" in your Steam library) on a computer. Steam puts it in the Half-Life folder:
+
+| System | Folder |
+|---|---|
+| Windows | `C:\Program Files (x86)\Steam\steamapps\common\Half-Life` |
+| Linux | `~/.steam/steam/steamapps/common/Half-Life` (or `~/.local/share/Steam/steamapps/common/Half-Life`) |
+| macOS | `~/Library/Application Support/Steam/steamapps/common/Half-Life` |
+
+You need two folders from there: `valve` and `cstrike`. Do not copy the `_hd` folders.
+
+**2. Put them here.** Copy both folders into `ports/cstrike` on the SD card (HOME partition), next to the engine files from this port.
+
+**3. Skip the port's own files.** If asked to replace `client.so`, `cs.so` or the menu files, choose Skip.
+
+When you are done, it should look like this:
+
+```
+ports/cstrike/
+  xash3d, run.sh, ...      from this port
+  valve/                   from your Steam folder
+  cstrike/                 from your Steam folder (merged with the port's files)
+```
 
 ## Game modes
 
