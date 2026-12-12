@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Counter-Strike 1.6 for goodluckOS" width="100%">
-</p>
+# Counter-Strike 1.6 for goodluckOS
 
 <p align="center">
   <img alt="status" src="https://img.shields.io/badge/status-beta-orange">
